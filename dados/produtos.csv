@@ -1,0 +1,21 @@
+id_produto,produto,categoria,preco_unitario
+P001,Fone Bluetooth,Eletrônicos,189.9
+P002,Smartwatch,Eletrônicos,459.0
+P003,Caixa de Som,Eletrônicos,249.9
+P004,Carregador Turbo,Eletrônicos,89.9
+P005,Mouse sem Fio,Eletrônicos,119.9
+P006,Jogo de Panelas,Casa,329.0
+P007,Luminária LED,Casa,99.9
+P008,Cafeteira,Casa,279.0
+P009,Organizador,Casa,59.9
+P010,Tênis Casual,Moda,299.9
+P011,Mochila,Moda,179.9
+P012,Óculos de Sol,Moda,149.9
+P013,Relógio Clássico,Moda,389.0
+P014,Garrafa Térmica,Esporte,79.9
+P015,Tapete de Yoga,Esporte,129.9
+P016,Halteres 5kg,Esporte,159.9
+P017,Kit Skincare,Beleza,199.9
+P018,Perfume 100ml,Beleza,349.0
+P019,Secador de Cabelo,Beleza,219.9
+P020,Escova Alisadora,Beleza,169.9
