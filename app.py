@@ -124,7 +124,8 @@ def desenhar_painel():
     ticket_ant = fat_ant / ped_ant if ped_ant else 0
     itens, itens_ant = df["quantidade"].sum(), anterior["quantidade"].sum()
 
-    k1, k2, k3, k4 = st.columns(4)
+    k1, k2 = st.columns(2)
+    k3, k4 = st.columns(2)
     k1.metric("Faturamento", moeda_curta(fat), variacao(fat, fat_ant), border=True,
               help=f"Valor exato: {moeda(fat)}")
     k2.metric("Pedidos", inteiro(ped), variacao(ped, ped_ant), border=True)
